@@ -3,7 +3,7 @@
 	"id": "CyvClient",
 	"downloads": {
 		"client": {
-			"url": "https://github.com/InsertPun/CyvClient-Extended/releases/latest/download/CyvClient.jar"
+			"url": "https://github.com/Morpheye/CyvClient-Extended/releases/latest/download/CyvClient.jar"
 		}
 	},
 	"javaVersion": {"component": "jre-legacy", "majorVersion": 8},
